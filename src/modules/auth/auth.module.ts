@@ -20,6 +20,7 @@ import type { AuthConfig } from './types/auth-config.type';
           issuer: auth.issuer,
           audience: auth.audience,
           secret: auth.accessSecret,
+          jwksUrl: auth.jwksUrl,
         };
       },
     },

@@ -16,4 +16,5 @@ export default registerAs('auth', () => ({
   issuer: process.env.BILLING_JWT_ISSUER ?? 'auth',
   audience: process.env.BILLING_JWT_AUDIENCE ?? 'zerotrust-api',
   accessSecret: readSecret('BILLING_JWT_ACCESS_SECRET', 'change-me-access-secret'),
+  jwksUrl: process.env.BILLING_JWKS_URL?.trim() || undefined,
 }));
