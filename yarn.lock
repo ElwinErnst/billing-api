@@ -68,8 +68,10 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@elwinernst/nest-auth@file:../../../sytadel-nest-auth":
+"@elwinernst/nest-auth@^0.4.0":
   version "0.4.0"
+  resolved "https://registry.yarnpkg.com/@elwinernst/nest-auth/-/nest-auth-0.4.0.tgz#8e1267d41b6e68a69925caa623ba5511c5f7bc2c"
+  integrity sha512-rSJS/NxIORlaT4lyBIsgwpgQCs/YajLZWmoD8zeJI5IpU4CjImJFyDUhfbX68uz31e2e0q9e6bn0OO8j+2f3sw==
   dependencies:
     jsonwebtoken "^9.0.3"
     jwks-rsa "^3.2.2"
